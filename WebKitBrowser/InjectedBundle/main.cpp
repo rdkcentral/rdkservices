@@ -33,7 +33,7 @@
 #include <syslog.h>
 
 #include "ClassDefinition.h"
-#include "NotifyWPEFramework.h"
+#include "NotifyThunder.h"
 #include "Utils.h"
 #include "WhiteListedOriginDomainsList.h"
 #include "RequestHeaders.h"

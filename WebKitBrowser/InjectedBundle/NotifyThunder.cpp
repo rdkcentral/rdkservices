@@ -17,7 +17,7 @@
  * limitations under the License.
  */
  
-#include "NotifyWPEFramework.h"
+#include "NotifyThunder.h"
 
 #include "Utils.h"
 
@@ -30,12 +30,12 @@ namespace JavaScript {
 
     namespace Functions {
 
-        NotifyThunder::NotifyWPEFramework()
+        NotifyWPEFramework::NotifyWPEFramework()
         {
         }
 
-        // Implementation of JS function: loops over arguments and passes all strings to WPEFramework.
-        JSValueRef NotifyThunder::HandleMessage(JSContextRef context, JSObjectRef,
+        // Implementation of JS function: loops over arguments and passes all strings to Thunder.
+        JSValueRef NotifyWPEFramework::HandleMessage(JSContextRef context, JSObjectRef,
             JSObjectRef, size_t argumentCount, const JSValueRef arguments[], JSValueRef*)
         {
             WKStringRef messageName = WKStringCreateWithUTF8CString(GetMessageName().c_str());
@@ -67,6 +67,7 @@ namespace JavaScript {
         }
 
         static JavaScriptFunctionType<NotifyWPEFramework> _instance(_T("wpe"));
+        static JavaScriptFunctionType<NotifyThunder> _instanceThunder(_T("wpe"));
     }
 }
 }

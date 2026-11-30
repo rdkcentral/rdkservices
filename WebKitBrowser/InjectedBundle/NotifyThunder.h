@@ -27,6 +27,9 @@ namespace Thunder {
 namespace JavaScript {
     namespace Functions {
 
+        // NOTE: the C++ class name is used as the JavaScript function name (see JavaScriptFunctionType).
+        // NotifyWPEFramework is kept as it is part of the runtime API (wpe.NotifyWPEFramework),
+        // NotifyThunder below is the new name for the same function.
         class NotifyWPEFramework {
         public:
             NotifyWPEFramework();
@@ -38,6 +41,9 @@ namespace JavaScript {
             {
                 return Tags::Notification;
             }
+        };
+
+        class NotifyThunder : public NotifyWPEFramework {
         };
     }
 }

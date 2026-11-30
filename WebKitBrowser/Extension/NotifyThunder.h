@@ -23,10 +23,10 @@
 
 namespace Thunder {
 namespace JavaScript {
-namespace NotifyWPEFramework {
+namespace NotifyThunder {
 
 void InjectJS(WebKitScriptWorld* world, WebKitFrame* frame);
 
-}  // NotifyWPEFramework
+}  // NotifyThunder
 }  // JavaScript
-}  // WPEFramework
+}  // Thunder

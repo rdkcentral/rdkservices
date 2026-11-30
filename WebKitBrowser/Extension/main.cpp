@@ -29,7 +29,7 @@
 #include "../Tags.h"
 
 #include "Milestone.h"
-#include "NotifyWPEFramework.h"
+#include "NotifyThunder.h"
 #include "RequestHeaders.h"
 #include "WhiteListedOriginDomainsList.h"
 
@@ -169,7 +169,7 @@ private:
     static void windowObjectClearedCallback(WebKitScriptWorld* world, WebKitWebPage* page, WebKitFrame* frame, PluginHost* host)
     {
         JavaScript::Milestone::InjectJS(world, frame);
-        JavaScript::NotifyWPEFramework::InjectJS(world, frame);
+        JavaScript::NotifyThunder::InjectJS(world, frame);
 
 #ifdef  ENABLE_SECURITY_AGENT
         JavaScript::SecurityAgent::InjectJS(world, frame);
